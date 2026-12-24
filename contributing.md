@@ -74,7 +74,7 @@ Merging the release PR publishes the crates to crates.io.
 Don't forget to add the release workflow as a trusted publisher for the
 newly published crate at crates.io:
 
-<https://crates.io/crates/bevy_descendant_collector/settings/new-trusted-publisher>
+<https://crates.io/crates/bevy_mod_erased_component_registry/settings/new-trusted-publisher>
 
 > - Workflow filename: `release_plz.yml`
 > - Environment name: `crates-io`
